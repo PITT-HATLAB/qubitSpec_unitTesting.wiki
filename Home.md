@@ -4,7 +4,8 @@ Is there a qubit? If yes, what are its properties?
 ## Qubit-Cavity Model
 ![image](https://user-images.githubusercontent.com/47376937/214661936-0af8f3b4-a08e-4509-9a0a-341c831dbdb2.png)
 1. Cavity driven at resonance **always**
-2. Drive qubit at a varying frequency _sensetive up to ~MHz_
+2. Drive qubit at a varying frequency _sensetive up to ~MHz
+
 Remember: Qubit has GHz Frequency range (>> $k_bT$ much larger than room temperature photons). Use frequency units with care (angular frequency)
 ___
 
