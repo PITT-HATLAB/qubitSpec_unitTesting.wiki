@@ -11,7 +11,7 @@ ___
 
 Spectroscopy is hard to do perfectly. Variables: Power, time of measurement, exciting the qubit at a lower frequency?
 
-## Initial goals:
+## Initial goals
 1. Using `qutip`, set up a quasi-realistic qubit-cavity model. Output is phase and amplitude from $a$. Add random Gaussian noise to the readout
 2. Plot case for $P_{\text{cavity}} << 1$ photon and varying the power in the cavity versus qubit drive frequency (stack traces using colors for $P_{\text{cavity}}$)
 3. Inspect number splitting (see Schuster thesis) if driving with more photons. 
