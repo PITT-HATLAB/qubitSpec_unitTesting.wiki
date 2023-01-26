@@ -18,7 +18,7 @@ we are building the '->' steps. Need to sanity check the fitting, need a routine
 Variables: 
 sweepStart, sweepStop, numPoints, VNAFreq, GenPower, VNAPower, numAverage,
 
-Cavity Power, $\sqrt{\kappa} \epsilon (a+a^\dag)$ where $\epsilon$ is voltage at port -> goes through attenuation before reaches cavity.
+Cavity Power, $\sqrt{\kappa} \epsilon (a+a^\dagger)$ where $\epsilon$ is voltage at port -> goes through attenuation before reaches cavity.
 
 Decay as $\sqrt{\kappa}a$
 
