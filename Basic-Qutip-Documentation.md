@@ -14,7 +14,7 @@ from qutip import (Options, about, basis, coherent, correlation, destroy,
 Example Hamiltonian
 qubit-resonator system
 ![image](https://user-images.githubusercontent.com/55113590/217059019-70f994c2-fa2f-42e7-ad7b-2038a04dcfa6.png)
-```
+```python
 N = 20
 
 wr = 2.0 * 2 * np.pi  # resonator frequency
